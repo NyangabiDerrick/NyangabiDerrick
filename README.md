@@ -2,7 +2,7 @@
 
 <!-- Dynamic Typing Header -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Hey+There%2C+I'm+Nyangabi+Derrick+%F0%9F%91%8B;Full+Stack+Developer+%7C+Cybersecurity+Analyst;AI+Engineer+%7C+Network+Architect;Learning+Machine+Learning+%26+DevOps;Building+the+Future%2C+One+Line+at+a+Time+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Hey+There%2C+I'm+Nyangabi+Derrick+%F0%9F%91%8B;Full+Stack+Developer;Cybersecurity+Analyst;AI+Engineer;Welcome+to+my+GitHub+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -24,7 +24,7 @@
 ```yaml
 Name        : Nyangabi Derrick
 GitHub      : NyangabiDerrick
-Role        : Full Stack Developer | Cybersecurity | AI Engineer
+Role        : Full Stack Developer | Cybersecurity Analyst | AI Engineer
 Focus       : Web • Security • Networks • Artificial Intelligence
 Learning    : Machine Learning 🤖 | DevOps ⚙️
 Mindset     : "Build secure. Think smart. Scale fast."
@@ -110,8 +110,8 @@ Mindset     : "Build secure. Think smart. Scale fast."
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=NyangabiDerrick&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00D9FF&icon_color=00D9FF&text_color=ffffff"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NyangabiDerrick&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00D9FF&text_color=ffffff"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=NyangabiDerrick&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00D9FF&text_color=00D9FF" alt="GitHub Stats"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NyangabiDerrick&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00D9FF&text_color=00D9FF" alt="Top Languages"/>
 
 <br/>
 
@@ -175,6 +175,6 @@ Mindset     : "Build secure. Think smart. Scale fast."
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&text=Thanks%20for%20visiting!&fontSize=24&fontColor=fff&animation=twinkling&fontAlignY=75"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&text=Thanks%20for%20visiting!&fontSize=24&fontColor=fff&animation=twinkling" alt="Footer"/>
 
 </div>
